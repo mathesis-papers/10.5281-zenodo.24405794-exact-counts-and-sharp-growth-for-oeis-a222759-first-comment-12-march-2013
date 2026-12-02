@@ -1,6 +1,6 @@
 [site]
 repo = "mathesis-papers/noe-2013-a222759-prime-cube-growth"
-base_url = "https://papers.trureturing.org/noe-2013-a222759-prime-cube-growth/"
+base_url = "https://papers.trureturing.org/10.5281-zenodo.24405794-exact-counts-and-sharp-growth-for-oeis-a222759-first-comment-12-march-2013/"
 post_build = ["bash", "-c", '''if [ -f docs/layer-mathesis/mathesis ]; then exec bash docs/layer-mathesis/mathesis site; else printf '%s\n' 'Mathesis post-build skipped: layer launcher is absent from repository being built'; fi''']
 languages = ["zh", "en"]
 [site.title]
